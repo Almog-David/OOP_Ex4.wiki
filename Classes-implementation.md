@@ -1,6 +1,6 @@
 # The classes: 
 
-## 1. Location class:
+### 1. Location class:
 
 This class represents a geo location <x,y,z> of the node in 3D space.
 
@@ -10,7 +10,7 @@ This class represents a geo location <x,y,z> of the node in 3D space.
    
 ``Double Z`` - Represents the z value in the 3D space.
 
-## 2. Node class:
+### 2. Node class:
 
 This class is designed to create a node/vertex in the graph. Each node in the graph has the following:
 
@@ -22,7 +22,7 @@ This class is designed to create a node/vertex in the graph. Each node in the gr
 
 ``Location pos`` – Represents the location of the node in the graph.
 
-## 3. Graph class:
+### 3. Graph class:
  
 This class is design to represent the graph. Each graph has a the following:
 ``Int counter`` - counts the changes in the graph (added node/added edge/removed node/ removed edge).
@@ -40,7 +40,7 @@ The graph has the following functions:
 * ``removeNode(int id)`` – remove/delete a node in the graph by his ID. 
 * ``removeEdge(int source, int destination)`` – remove/ delete an Edge from the graph by his source and destination ID.
 
-## 4. GraphAlgo class: 
+### 4. GraphAlgo class: 
 
 This class has algorithms that can be run on the graph. The GraphAlgo has an graph parameter ``Graph graph`` in order to activate the functions on that graph.
 
@@ -60,7 +60,7 @@ Because all of the graphs we get from the server are a connected – we can get 
 
 * ``save(String file)/load(String file):`` saves the graph to Json object and loading the graph from Json String.  
 
-## 5. Agent class: 
+### 5. Agent class: 
 This class define an agent for the game. Every agent has the following:
 
 ``Int id ``-  Represents a unique ID for the agent.
@@ -77,7 +77,7 @@ This class define an agent for the game. Every agent has the following:
 
 ``Boolean tag`` – tell us if the agent has been assigned to capture a pokemon or not. 
 
-## 6. Pokemon class: 
+### 6. Pokemon class: 
 This class define a pokemon in the game. Every pokemon has the following parameters: 
 
 ``Double value`` – Represents the amount of point the agent gets if he captured the pokemon.
@@ -91,7 +91,7 @@ The client class is responsible for the connection between the player and the se
 
 This class has provided to us by our professor.
  
-## 8. Student_code class 
+### 8. Student_code class: 
 In the student_code class we take all the information from the client and we need to use it in order to run the game and decide which agent is going to where. 
 
 In the main function we will save all the information from the client in several objects. Then, we will allocate all the agents in the center of the graph by using the center() function of GraphAlgo. 
