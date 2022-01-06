@@ -42,7 +42,7 @@ The graph has the following functions:
 
 ## 4. GraphAlgo class: 
 
-This class has algorithms that can be run on the graph. The GraphAlgo has an graph parameter "Graph graph`` in order to activate the functions on that graph.
+This class has algorithms that can be run on the graph. The GraphAlgo has an graph parameter ``Graph graph`` in order to activate the functions on that graph.
 
 The GraphAlgo has the following functions:
 
@@ -75,18 +75,30 @@ This class define an agent for the game. Every agent has the following:
 
 ``Location pos`` – Represents the agent 3D location on the graph.
 
-``Boolean tag`` – tell us if the agent has been assigned to capture a poemon or not. 
+``Boolean tag`` – tell us if the agent has been assigned to capture a pokemon or not. 
 
+## 6. Pokemon class: 
+This class define a pokemon in the game. Every pokemon has the following parameters: 
 
-Pokemon class – this class define a pokemon in the game. Every pokemon has the following parameters: 
-Double value – Represents the amount of point the agent gets if he captured the pokemon.
-Int type – tell us the type of the edge this pokemon is on: -1 if the source ID is bigger than destination ID and  1 if the destination ID is bigger than the source ID.
-Location pos – Represents the pokemon 3D location on the graph.
-Client class – The client class is responsible for the connection between the player and the server and give to the user all the information about the stage of the game (type of graph, the information about the agents and pokemons, the time of the stage etc..) . This class has provided to us by our professor. 
-Student_code class – In the student_code class we take all the information from the client and we need to use it in order to run the game and decide which agent is going to where. 
+``Double value`` – Represents the amount of point the agent gets if he captured the pokemon.
+
+``Int type`` – tell us the type of the edge this pokemon is on: -1 if the source ID is bigger than destination ID and  1 if the destination ID is bigger than the source ID.
+
+``Location pos`` – Represents the pokemon 3D location on the graph.
+
+### 7. Client class:
+The client class is responsible for the connection between the player and the server and give to the user all the information about the stage of the game (type of graph, the information about the agents and pokemons, the time of the stage etc..). 
+
+This class has provided to us by our professor.
+ 
+## 8. Student_code class 
+In the student_code class we take all the information from the client and we need to use it in order to run the game and decide which agent is going to where. 
+
 In the main function we will save all the information from the client in several objects. Then, we will allocate all the agents in the center of the graph by using the center() function of GraphAlgo. 
+
 After we allocated the agents at the beginning of the game we will activate the game. While the game is running we keep pulling all the information from the client and we will assign to every agent a pokemon that on the graph by using the function CatchPokemon.
 The function CatchPokemon is going throw all the pokemon that are currently on the graph/ in the game and check if they been captured/tagged or not. If not, were going throw all the agents in the game and check if one of them is available  - has no path to go throw. 
+
 Then, if the agent is available we will calculate the total time it will take him to reach to this pokemon. The agent with the lowest total time will be chosen, gets the path to that pokemon and the pokemon will be captured. 
 We continue to do this until the time of the game has ended or until the player will press the stop button which turn off the game.    
 
