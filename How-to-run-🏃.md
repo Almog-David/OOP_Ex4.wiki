@@ -1,4 +1,3 @@
-# How to run 🏃 
 In order to run the game you need to do the following steps: 
 
 1. clone this GitHub repository ``https://github.com/Almog-David/OOP_Ex4.git`` or download the ZIP codes.
