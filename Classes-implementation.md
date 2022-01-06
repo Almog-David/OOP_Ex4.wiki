@@ -23,6 +23,7 @@ This class is designed to create a node/vertex in the graph. Each node in the gr
 ### 3. Graph class:
  
 This class is design to represent the graph. Each graph has a the following:
+
 ``Int counter`` - counts the changes in the graph (added node/added edge/removed node/ removed edge).
 
 ``Hashmap<Integer, Node> nodes`` – saves the nodes of the graph in a pair of (key)node id: (value)Node.
