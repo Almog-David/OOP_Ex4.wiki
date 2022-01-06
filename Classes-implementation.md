@@ -1,5 +1,3 @@
-# The classes: 
-
 ### 1. Location class:
 
 This class represents a geo location <x,y,z> of the node in 3D space.
