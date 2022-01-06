@@ -11,3 +11,5 @@ In order to run the game you need to do the following steps:
 5. After you activate the client/server, open the student_code class and run the program. 
 
 6. The game begin! enjoy :smile:
+
+![have fun](https://github.com/Almog-David/OOP_Ex4/blob/main/src/Pictures/Pok%C3%A9mon.gif)
