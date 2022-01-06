@@ -64,7 +64,7 @@ This class define an agent for the game. Every agent has the following:
 
 ``Int id ``-  Represents a unique ID for the agent.
 
-``Double Value`` - saves the points this agent gained by capturing a pokemon.
+``Double Value`` - saves the points this agent gained by capturing a Pokémon.
 
 ``Int src`` – Represents the agent current node id position.
 
@@ -74,19 +74,19 @@ This class define an agent for the game. Every agent has the following:
 
 ``Location pos`` – Represents the agent 3D location on the graph.
 
-``Boolean tag`` – tell us if the agent has been assigned to capture a pokemon or not. 
+``Boolean tag`` – tell us if the agent has been assigned to capture a Pokémon or not. 
 
 ### 6. Pokemon class: 
-This class define a pokemon in the game. Every pokemon has the following parameters: 
+This class define a Pokémon in the game. Every Pokémon has the following parameters: 
 
-``Double value`` – Represents the amount of point the agent gets if he captured the pokemon.
+``Double value`` – Represents the amount of point the agent gets if he captured the Pokémon.
 
-``Int type`` – tell us the type of the edge this pokemon is on: -1 if the source ID is bigger than destination ID and  1 if the destination ID is bigger than the source ID.
+``Int type`` – tell us the type of the edge this Pokémon is on: -1 if the source ID is bigger than destination ID and  1 if the destination ID is bigger than the source ID.
 
-``Location pos`` – Represents the pokemon 3D location on the graph.
+``Location pos`` – Represents the Pokémon 3D location on the graph.
 
 ### 7. Client class:
-The client class is responsible for the connection between the player and the server and give to the user all the information about the stage of the game (type of graph, the information about the agents and pokemons, the time of the stage etc..). 
+The client class is responsible for the connection between the player and the server and give to the user all the information about the stage of the game (type of graph, the information about the agents and Pokémon's, the time of the stage etc..). 
 
 This class has provided to us by our professor.
  
@@ -95,9 +95,9 @@ In the student_code class we take all the information from the client and we nee
 
 In the main function we will save all the information from the client in several objects. Then, we will allocate all the agents in the center of the graph by using the center() function of GraphAlgo. 
 
-After we allocated the agents at the beginning of the game we will activate the game. While the game is running we keep pulling all the information from the client and we will assign to every agent a pokemon that on the graph by using the function CatchPokemon.
-The function CatchPokemon is going throw all the pokemon that are currently on the graph/ in the game and check if they been captured/tagged or not. If not, were going throw all the agents in the game and check if one of them is available  - has no path to go throw. 
+After we allocated the agents at the beginning of the game we will activate the game. While the game is running we keep pulling all the information from the client and we will assign to every agent a Pokémon that on the graph by using the function ``CatchPokémon``.
+The function ``CatchPokémon`` is going throw all the Pokémon that are currently on the graph/ in the game and check if they been captured/tagged or not. If not, were going throw all the agents in the game and check if one of them is available  - has no path to go through. 
 
-Then, if the agent is available we will calculate the total time it will take him to reach to this pokemon. The agent with the lowest total time will be chosen, gets the path to that pokemon and the pokemon will be captured. 
+Then, if the agent is available we will calculate the total time it will take him to reach to this Pokémon. The agent with the lowest total time will be chosen, gets the path to that Pokémon and the Pokémon will be captured. 
 We continue to do this until the time of the game has ended or until the player will press the stop button which turn off the game.    
 
