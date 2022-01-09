@@ -6,4 +6,6 @@ In the graphical user interface of the game window you have the following:
 
 ****Score**** – In the score window you will see the number of points all the agents in the game have earned. 
 
-****Time**** – In the time window you will see how much time is left for the game    
+****Time**** – In the time window you will see how much time is left for the game  
+
+![GUI](https://github.com/Almog-David/OOP_Ex4/blob/main/src/Pictures/GUI.PNG)  
