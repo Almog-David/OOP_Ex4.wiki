@@ -102,3 +102,5 @@ We are going through all the Pokémon that are currently on the graph/ in the ga
 Then, if the Pokémon hasn't been captured  we will calculate the total time it will take the agent to reach to this Pokémon. The Pokémon with the lowest total time will be chosen, gets the path to that Pokémon and the Pokémon will be captured. 
 We continue to do this until the time of the game has ended or until the player will press the stop button which turn off the game.    
 
+![uml](https://github.com/Almog-David/OOP_Ex4/blob/main/src/Pictures/Ex4_UML.png)
+
