@@ -93,11 +93,12 @@ This class has provided to us by our professor.
 ### 8. Student_code class: 
 In the student_code class we take all the information from the client and we need to use it in order to run the game and decide which agent is going to where. 
 
-In the main function we will save all the information from the client in several objects. Then, we will allocate all the agents in the center of the graph by using the center() function of GraphAlgo. 
+In the main function we will save all the information from the client in several objects. Then, we will allocate all the agents in the first Pokémon's position just for a better start and if the number of agents is bigger then the number of the Pokémon's, we allocate the rest in the center of the graph by using the center() function of GraphAlgo. 
 
-After we allocated the agents at the beginning of the game we will activate the game. While the game is running we keep pulling all the information from the client and we will assign to every agent a Pokémon that on the graph by using the function ``CatchPokémon``.
-The function ``CatchPokémon`` is going throw all the Pokémon that are currently on the graph/ in the game and check if they been captured/tagged or not. If not, were going throw all the agents in the game and check if one of them is available  - has no path to go through. 
+After we allocated the agents at the beginning of the game we will activate the game. While the game is running we keep pulling all the information from the client and we will assign to every agent a Pokémon that on the graph.
+For every agent we are going through the list of the Pokémon's ans we are searching for the closest Pokémon in the graph/ currently in the game. For each Pokémon we will check if he's been captured by another agent or not.
+We are going through all the Pokémon that are currently on the graph/ in the game and check if they been captured/tagged or not. If not, were going through all the agents in the game and check if one of them is available  - has no path to go through. 
 
-Then, if the agent is available we will calculate the total time it will take him to reach to this Pokémon. The agent with the lowest total time will be chosen, gets the path to that Pokémon and the Pokémon will be captured. 
+Then, if the Pokémon hasn't been captured  we will calculate the total time it will take the agent to reach to this Pokémon. The Pokémon with the lowest total time will be chosen, gets the path to that Pokémon and the Pokémon will be captured. 
 We continue to do this until the time of the game has ended or until the player will press the stop button which turn off the game.    
 
